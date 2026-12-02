@@ -1,0 +1,7 @@
+- insert:
+    - id: voice-guard
+      name: "@qzsecftb/dsh-voice-guard"
+      config:
+        enabled: true
+        minChars: 12
+        maxPerTurn: 3
